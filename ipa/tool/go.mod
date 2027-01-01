@@ -1,6 +1,6 @@
 module ipadicttool
 
-go 1.24.1
+go 1.25.0
 
 replace (
 	github.com/ikawaha/kagome-dict => ./../..
@@ -10,5 +10,5 @@ replace (
 require (
 	github.com/ikawaha/kagome-dict v1.1.7
 	github.com/ikawaha/kagome-dict/ipa v1.2.1
-	golang.org/x/text v0.32.0
+	golang.org/x/text v0.39.0
 )
